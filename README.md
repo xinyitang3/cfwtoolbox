@@ -5,6 +5,8 @@
 [![Clash for Windows](https://img.shields.io/badge/Clash%20for%20Windows-v0.20.39-26A5E4)]()
 [![License](https://img.shields.io/badge/License-MIT-green)]()
 [![Last Commit](https://img.shields.io/github/last-commit/xinyitang3/cfwtoolbox?label=Last%20Commit)](https://github.com/xinyitang3/cfwtoolbox/commits)
+[![Repo Size](https://img.shields.io/github/repo-size/xinyitang3/cfwtoolbox?label=Repo%20Size)](https://github.com/xinyitang3/cfwtoolbox)
+[![Telegram](https://img.shields.io/badge/Telegram-@MiaChatChannel-26A5E4?logo=telegram)](https://t.me/MiaChatChannel)
 
 > ⭐ **如果觉得好用，点个 Star 支持一下～**
 
