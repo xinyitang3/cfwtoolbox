@@ -8,7 +8,7 @@
 [![Repo Size](https://img.shields.io/github/repo-size/xinyitang3/cfwtoolbox?label=Repo%20Size)](https://github.com/xinyitang3/cfwtoolbox)
 [![Telegram](https://img.shields.io/badge/Telegram-@MiaChatChannel-26A5E4?logo=telegram)](https://t.me/MiaChatChannel)
 
-> ⭐ **如果觉得好用，点个 Star 支持一下～**
+> **如果觉得好用，点个 Star 支持一下～**
 
 一个面向 **Clash for Windows v0.20.39** 的命令行工具箱。通过纯 BAT + PowerShell 实现内核切换、内核更新、语言包切换、分流规则注入、Geo 数据库更新等常用运维操作，双击即用。
 
@@ -18,34 +18,34 @@
 
 ---
 
-### 📍 快速导航
-- 🚀 [我要部署](#-部署步骤)
-- 🧭 [我要了解功能](#-功能说明)
-- 🕒 [我要配置 Geo 定时更新](#%EF%B8%8F-geo-定时更新配置)
-- 🌐 [CDN 源清单](#-cdn-源清单)
-- ❓ [常见问题](#-常见问题)
+### 快速导航
+- [我要部署](#部署步骤)
+- [我要了解功能](#功能说明)
+- [我要配置 Geo 定时更新](#geo-定时更新配置)
+- [CDN 源清单](#cdn-源清单)
+- [常见问题](#常见问题)
 
 ---
 
-## ✨ 功能特性
+## 功能特性
 
 | 功能 | 说明 |
 | :--- | :--- |
-| 🔄 **切换内核** | 在 Mihomo（Meta）和 Premium 之间切换，自动备份当前内核 |
-| ⬆️ **更新内核** | 从 GitHub 拉取 Mihomo / Premium 最新版，校验后覆盖 |
-| 🌏 **切换语言** | 简体中文 / English 一键切换，缺失语言包自动下载 |
-| 🎛️ **控制 Clash** | 启动 / 关闭 / 重启，关闭时自动清理系统代理 |
-| 🧹 **整理内核文件** | 按类型重命名，自动补齐缺失的内核文件 |
-| 🔍 **查看内核应用** | 检测三个内核文件的实际类型（Meta / Premium） |
-| 🧩 **注入分流规则** | 向 Clash for Windows mixin 配置注入 Loyalsoldier 规则集 |
-| 🌐 **更新 Geo 数据库** | GeoSite / GeoIP / Country.mmdb / GeoLite2-ASN.mmdb 一键更新 |
-| 🔃 **更新脚本** | 从 GitHub 拉取最新版本覆盖本地脚本 |
-| 🛡️ **多重 CDN 回退** | 每个下载项配置多个镜像源，逐个尝试，自动切换 |
-| 💾 **备份与恢复** | 内核切换前自动备份，保留最近 3 个版本，可一键回滚 |
+| **切换内核** | 在 Mihomo（Meta）和 Premium 之间切换，自动备份当前内核 |
+| **更新内核** | 从 GitHub 拉取 Mihomo / Premium 最新版，校验后覆盖 |
+| **切换语言** | 简体中文 / English 一键切换，缺失语言包自动下载 |
+| **控制 Clash** | 启动 / 关闭 / 重启，关闭时自动清理系统代理 |
+| **整理内核文件** | 按类型重命名，自动补齐缺失的内核文件 |
+| **查看内核应用** | 检测三个内核文件的实际类型（Meta / Premium） |
+| **注入分流规则** | 向 Clash for Windows mixin 配置注入 Loyalsoldier 规则集 |
+| **更新 Geo 数据库** | GeoSite / GeoIP / Country.mmdb / GeoLite2-ASN.mmdb 一键更新 |
+| **更新脚本** | 从 GitHub 拉取最新版本覆盖本地脚本 |
+| **多重 CDN 回退** | 每个下载项配置多个镜像源，逐个尝试，自动切换 |
+| **备份与恢复** | 内核切换前自动备份，保留最近 3 个版本，可一键回滚 |
 
 ---
 
-## 📦 文件清单
+## 文件清单
 
 | 文件 | 说明 |
 | :--- | :--- |
@@ -60,7 +60,7 @@
 
 ---
 
-## 🖥️ 系统要求
+## 系统要求
 
 - **操作系统**：Windows
 - **必备**：Clash for Windows v0.20.39
@@ -68,7 +68,7 @@
 
 ---
 
-## 🚀 部署步骤
+## 部署步骤
 
 1. **下载 `cfwtoolbox.bat`**，放到 Clash for Windows 根目录（与 `Clash for Windows.exe` 同级）。
 
@@ -89,11 +89,11 @@
 
 3. **双击 `cfwtoolbox.bat`**，看到菜单即部署完成。
 
-4. **（可选）配置 Geo 定时更新**：见 [Geo 定时更新配置](#%EF%B8%8F-geo-定时更新配置)。
+4. **（可选）配置 Geo 定时更新**：见 [Geo 定时更新配置](#geo-定时更新配置)。
 
 ---
 
-## 🧭 功能说明
+## 功能说明
 
 ### 1. 切换内核
 
@@ -104,7 +104,7 @@
 
 流程：检测目标内核类型 → 停止 Clash for Windows → 备份当前内核 → 覆盖 → 启动 Clash for Windows。
 
-> 💡 如果目标内核文件不存在，会提示是否从 GitHub 下载。
+> 如果目标内核文件不存在，会提示是否从 GitHub 下载。
 
 ### 2. 更新内核
 
@@ -126,7 +126,7 @@
 
 首次切换时缺失的语言包会自动下载（约 30MB，从 `xinyitang3/cfwtoolbox` 的 `master` 分支）。
 
-> 💡 语言包下载后本地缓存，后续切换不再重复下载。
+> 语言包下载后本地缓存，后续切换不再重复下载。
 
 ### 4. 控制 Clash
 
@@ -192,7 +192,7 @@ Premium [premium.exe]: Premium
 
 ---
 
-## ⚙️ Geo 定时更新配置
+## Geo 定时更新配置
 
 `Geo update.ps1` 和 `Geo update.xml` 用于配置 Windows 任务计划，每天自动更新 Geo 数据库。
 
@@ -234,7 +234,7 @@ Premium [premium.exe]: Premium
 
 ---
 
-## 🌐 CDN 源清单
+## CDN 源清单
 
 所有下载项均配置多个镜像，按顺序尝试，第一个成功即退出。
 
@@ -266,17 +266,17 @@ Premium [premium.exe]: Premium
 
 ---
 
-## ❓ 常见问题
+## 常见问题
 
 <details>
-<summary>📁 脚本提示"找不到内核目录"</summary>
+<summary>脚本提示"找不到内核目录"</summary>
 
 确认脚本与 `Clash for Windows.exe` 同级，且 `resources\static\files\win\x64\` 目录存在。
 
 </details>
 
 <details>
-<summary>🧩 注入分流规则后不生效</summary>
+<summary>注入分流规则后不生效</summary>
 
 1. 确认 Clash for Windows 界面的**混合配置开关已打开**
 2. 检查 `data\cfw-settings.yaml` 中是否有 `mixinText` 字段
@@ -285,14 +285,14 @@ Premium [premium.exe]: Premium
 </details>
 
 <details>
-<summary>💾 内核备份占用空间大</summary>
+<summary>内核备份占用空间大</summary>
 
 `resources\static\files\win\x64\kernel-backup\` 目录只保留最近 3 个备份，会自动清理。如需手动清理，直接删除该目录即可。
 
 </details>
 
 <details>
-<summary>🕒 Geo 定时任务不执行</summary>
+<summary>Geo 定时任务不执行</summary>
 
 1. 检查任务计划程序中任务是否存在且启用
 2. 确认 XML 中的 PowerShell 路径正确
@@ -302,7 +302,7 @@ Premium [premium.exe]: Premium
 </details>
 
 <details>
-<summary>🚫 关闭 Clash 后系统代理未清除</summary>
+<summary>关闭 Clash 后系统代理未清除</summary>
 
 脚本关闭 Clash for Windows 时会执行：
 
@@ -315,7 +315,7 @@ Premium [premium.exe]: Premium
 
 ---
 
-## 🙏 致谢
+## 致谢
 
 **主程序与内核**
 
